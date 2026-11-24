@@ -68,13 +68,3 @@ LLM-Practical-Portfolio/
 - Pandas, NumPy, NLTK, Scikit-learn, Matplotlib, Seaborn
 - (More libraries will be added as the labs progress)
 
-## Use of Generative AI
-
-This assessment is classified as **Assisted Work**. Generative AI tools were used only in the permitted ways listed below:
-
-- [ ] A2 - Planning and structuring the repository
-- [ ] A4 - Research assistance
-- [ ] A5 - Language refinement of documentation
-- [ ] A8 - Technical guidance and debugging support
-
-All code in this repository was written, tested and debugged by me. Any external code sources are referenced in the relevant lab README.
