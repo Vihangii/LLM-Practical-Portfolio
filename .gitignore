@@ -1,3 +1,5 @@
+
+
 # Python
 __pycache__/
 *.pyc
@@ -13,3 +15,7 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+
+rag_env/
+chroma_db/
+Lab-05-RAG-Pipeline/data/uploads/
