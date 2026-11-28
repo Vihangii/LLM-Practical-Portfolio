@@ -19,3 +19,8 @@ Thumbs.db
 rag_env/
 chroma_db/
 Lab-05-RAG-Pipeline/data/uploads/
+
+# Google API secrets (never upload these)
+credentials.json
+token.json
+student_memory.db
