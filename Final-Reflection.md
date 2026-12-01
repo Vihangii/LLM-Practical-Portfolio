@@ -18,11 +18,15 @@ This lab gave me the foundation for the rest of the module. I learned how to cle
 
 What I remember most is when the model predicted *"I did not expect it to be this good"* as negative. This made me understand that counting words is not the same as understanding language, because the model ignores word order. I also learned that small details matter, for example that removing stopwords would have removed the word *not*, which is very important for sentiment. This lab made me curious about how models like Transformers can understand context, which I explored later in Lab 03.
 
+**Key skills:** Text preprocessing, Bag of Words and TF-IDF, training Logistic Regression and SVM, evaluating with accuracy, precision, recall and F1-score.
+
 ### Lab 02 - LLMs in Everyday Life
 
 In this group activity, my partner Imadi and I used an LLM as a product-development partner to design SpendSense, a budgeting app for Sri Lankan university students. I was responsible for the LLM research and the mock-up designs.
 
 I learned how useful an LLM can be for brainstorming, researching a problem and finding weaknesses in an idea. For example, it pointed out that Google Play does not allow most apps to read SMS messages, which changed how we designed the app. But I also learned that we could not use its answers directly. Some suggestions were too general and did not fit our situation, and the final decisions, like the name and the main features, were made by us. This lab showed me that LLMs work best when they support human thinking instead of replacing it. It also improved my teamwork and communication skills.
+
+**Key skills:** Using an LLM for problem research and idea generation, critiquing ideas, creating a user persona, designing app mock-ups, teamwork and presenting a product idea.
 
 ### Lab 03 - Tiny Transformer
 
@@ -30,11 +34,15 @@ This was the lab where I really understood how an LLM works inside. I built a sm
 
 My model reached a validation perplexity of 3.64, and it learned the style of the stories, such as starting with "Once upon a time" and using names and dialogue. But the stories still did not make sense, because a model with less than one million parameters trained on a laptop cannot learn meaning. Through my experiments, I found that training for longer had the biggest effect on the results, much more than changing the number of heads. Seeing the loss go down and the text slowly improve helped me understand concepts like perplexity, overfitting and why real LLMs need so much data and computing power.
 
+**Key skills:** Building a character-level tokenizer, implementing self-attention and a Transformer in PyTorch, training with AdamW, measuring loss and perplexity, running hyperparameter experiments, saving and loading a model.
+
 ### Lab 04 - Fine-Tuning
 
 In this lab, I fine-tuned Qwen2.5-0.5B-Instruct with QLoRA on my own dataset of 40 question-answer pairs about a fictional computer shop. I was surprised that by loading the model in 4-bit and using LoRA, I only needed to train 1.75% of the parameters, and the training took less than a minute on a free GPU.
 
 The most important lesson came from comparing the model before and after fine-tuning. The fine-tuned model gave perfect answers to questions from the training data, but for new questions it confidently made up wrong answers. For example, it said the warranty covers spilled tea, even though my own dataset says it does not. The training loss went down to almost zero, which I first thought was a good result, but I realised it actually meant the model had memorised the answers instead of learning the facts. This taught me that fine-tuning is good for teaching a style or format, but it is not a reliable way to give a model new knowledge.
+
+**Key skills:** Creating an instruction dataset, configuring LoRA/QLoRA, fine-tuning with SFTTrainer on a cloud GPU, comparing models before and after training.
 
 ### Lab 05 - RAG Pipeline
 
@@ -42,11 +50,15 @@ This lab answered the problem I found in Lab 04. I built a University AI Assista
 
 The part I learned the most from was when the system could not find the answer "at least 30 question-and-answer pairs" in Lab Sheet 4, even though it was clearly in the document. I investigated the problem and found that the line was inside one large chunk with other steps. I tested different chunk sizes and found that 700 characters worked best (6 out of 6 questions correct), compared with 4 out of 6 for 1000 and 500. This taught me that settings in a RAG system have a big effect, and that they should be tested properly instead of guessed. I also saw that RAG is much safer than fine-tuning for factual questions, because the system said it could not find the answer when the information was not in the documents, instead of making something up.
 
+**Key skills:** Loading and chunking PDF documents, creating embeddings, using ChromaDB as a vector database, building a RAG pipeline with LangChain and Ollama, tuning the chunk size, building a Streamlit app.
+
 ### Lab 06 - AI Agents
 
 In the final lab, I built AI agents that decide by themselves when and which tool to use. My agents could use a calculator, open Notepad, search files, remember facts about me in a SQLite database, search my Lab 05 knowledge base and create events in my real Google Calendar.
 
 It was very satisfying to see the different labs come together, especially when my agent used the Lab 05 knowledge base as a tool to answer the same question that had failed before. However, this lab also showed me the risks of agents. The LLM sometimes reported the wrong result, for example saying a calendar event was created after I had rejected it. Because I had added a human approval step and safety checks in the code, my calendar was still protected. I learned that when an AI can take real actions, important rules must be enforced in the code and not only in the prompt, and that the user should always be able to see what really happened.
+
+**Key skills:** Creating tools with LangChain, tool calling with a local LLM, building an agent loop, short-term and long-term (SQLite) memory, connecting to the Google Calendar API with OAuth 2.0, adding human approval for real actions.
 
 ## Challenges Faced
 
