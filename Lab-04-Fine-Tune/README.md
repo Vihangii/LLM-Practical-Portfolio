@@ -198,11 +198,3 @@ The full comparison is saved in [data/comparison_results.csv](data/comparison_re
 | [screenshots/finetuned_answers.png](screenshots/finetuned_answers.png) | Answers after fine-tuning |
 | [screenshots/comparison.png](screenshots/comparison.png) | Side-by-side comparison table |
 | [lora_adapter/](lora_adapter/) | The saved LoRA adapter and tokenizer |
-
-## References
-
-- Hu, E.J. et al. (2021) 'LoRA: Low-Rank Adaptation of Large Language Models', *arXiv preprint* arXiv:2106.09685.
-- Dettmers, T. et al. (2023) 'QLoRA: Efficient Finetuning of Quantized LLMs', *arXiv preprint* arXiv:2305.14314.
-- Qwen Team (2024) *Qwen2.5-0.5B-Instruct* [Model]. Hugging Face. Available at: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct
-- Hugging Face (2024) *PEFT: Parameter-Efficient Fine-Tuning* [Software]. Available at: https://github.com/huggingface/peft
-

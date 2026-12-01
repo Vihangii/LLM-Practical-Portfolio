@@ -96,8 +96,3 @@ Notebook: [Lab01_Sentiment_Analysis.ipynb](notebook/Lab01_Sentiment_Analysis.ipy
 - Understood how Bag of Words and TF-IDF convert text into numerical vectors, and the difference between them.
 - Learned to train and compare classifiers using Scikit-learn and evaluate them with Accuracy, Precision, Recall and F1-score.
 - Understood the limitations of word-count based models, which helps explain why context-aware models such as transformers are needed.
-
-## References
-
-- Kotzias, D. (2015) *Sentiment Labelled Sentences* [Dataset]. UCI Machine Learning Repository. Available at: https://doi.org/10.24432/C57604
-- Pedregosa, F. et al. (2011) 'Scikit-learn: Machine Learning in Python', *Journal of Machine Learning Research*, 12, pp. 2825-2830.

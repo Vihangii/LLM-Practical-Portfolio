@@ -151,9 +151,3 @@ The demo runs locally at http://127.0.0.1:7860. You can type the start of a stor
 | [results/experiments_val_loss.png](results/experiments_val_loss.png) | Validation loss of the Step 10 experiments |
 | [results/gradio_demo.png](results/gradio_demo.png) | Screenshot of the Gradio story generator |
 | [results/tiny_transformer.pt](results/tiny_transformer.pt) | Saved model (weights, config and vocabulary, about 4.4 MB) |
-
-## References
-
-- Eldan, R. and Li, Y. (2023) 'TinyStories: How Small Can Language Models Be and Still Speak Coherent English?', *arXiv preprint* arXiv:2305.07759.
-- Vaswani, A. et al. (2017) 'Attention Is All You Need', *Advances in Neural Information Processing Systems*, 30.
-- Paszke, A. et al. (2019) 'PyTorch: An Imperative Style, High-Performance Deep Learning Library', *Advances in Neural Information Processing Systems*, 32.
